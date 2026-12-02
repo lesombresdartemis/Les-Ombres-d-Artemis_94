@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les Ombres d’Artémis</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:#050306;color:#f2d5a5;font-family:Georgia,serif}
+main{width:min(100vw,100svh,960px);aspect-ratio:1;position:relative;overflow:hidden;container-type:inline-size}
+canvas{display:block;width:100%;height:100%}
+.copy{position:absolute;inset:61.5% 3% auto;text-align:center}
+.copy>*{opacity:0;margin:0}
+h1{font-size:7.8cqw;font-weight:400;line-height:.98;letter-spacing:.065em;color:#f1ce8e;text-shadow:0 0 12px #dca05837}
+h1 span{display:block;font-size:.81em;letter-spacing:.085em}
+.subtitle{margin-top:1.55cqw;font-size:2.05cqw;letter-spacing:.28em;color:var(--violet-soft)}
+.motto{position:absolute;top:83cqw;left:8%;right:8%;color:var(--violet-soft);font-size:2.9cqw;font-style:italic}
+.enter{visibility:hidden;display:inline-block;margin-top:9cqw;padding:1.2cqw 6.5cqw;border:1px solid #aa8155;border-radius:99px;color:#ffe5b8;text-decoration:none;letter-spacing:.22em;font-size:2cqw;background:radial-gradient(ellipse at bottom,var(--plum),transparent 70%)}
+.enter.ready{visibility:visible;animation:pulse 3.8s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 24px #a963b368,inset 0 0 14px #dc9fd352}}
+button{position:absolute;z-index:1;top:2%;right:2%;color:#e4c69c;background:#0a0710a0;border:1px solid transparent;border-radius:4px;padding:8px;font:clamp(10px,1.35cqw,14px) Georgia,serif;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid #e4b7ed;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.enter.ready{animation:none}}
+/* Palette de la bannière du site de l’association. */
+:root{--night:#09060d;--plum:#24122f;--violet:#6e35a7;--violet-soft:#b68bd6;--gold:#d8b36a;--lilac:#d7b8f2}
+.memorial-stars{position:absolute;inset:2% 4% 12%;pointer-events:none;opacity:0}
+.memorial-stars span{position:absolute;transform:translate(-50%,-50%);line-height:1;color:var(--gold);text-shadow:0 0 .58em #d8b36aa3}
+.memorial-stars .lilac{color:var(--lilac);text-shadow:0 0 .58em #6e35a7a3}
+</style>
+<script src="film.js" defer></script>
+<body>
+<main>
+<button type="button" id="skip">Passer l’introduction</button>
+<canvas id="scene" width="768" height="768" role="img" aria-label="Artémis se transforme en chat noir dans un croissant doré"></canvas>
+<div class="memorial-stars" aria-hidden="true">
+<span style="left:7%;top:12%;font-size:1.85cqw">✦</span>
+<span class="lilac" style="left:18%;top:4%;font-size:1.19cqw">✧</span>
+<span style="left:35%;top:1%;font-size:2.39cqw">✦</span>
+<span class="lilac" style="left:54%;top:0%;font-size:1.29cqw">✧</span>
+<span style="left:74%;top:5%;font-size:1.72cqw">✦</span>
+<span style="left:90%;top:14%;font-size:2.47cqw">✦</span>
+<span class="lilac" style="left:97%;top:31%;font-size:1.25cqw">✧</span>
+<span style="left:98%;top:51%;font-size:1.98cqw">✦</span>
+<span class="lilac" style="left:92%;top:71%;font-size:1.35cqw">✧</span>
+<span style="left:79%;top:89%;font-size:2.23cqw">✦</span>
+<span class="lilac" style="left:61%;top:97%;font-size:1.25cqw">✧</span>
+<span style="left:42%;top:98%;font-size:1.95cqw">✦</span>
+<span class="lilac" style="left:23%;top:92%;font-size:1.35cqw">✧</span>
+<span style="left:7%;top:79%;font-size:2.34cqw">✦</span>
+<span class="lilac" style="left:1%;top:59%;font-size:1.19cqw">✧</span>
+<span style="left:1%;top:34%;font-size:1.78cqw">✦</span>
+<span class="lilac" style="left:17%;top:18%;font-size:1.15cqw">✧</span>
+<span style="left:87%;top:40%;font-size:1.42cqw">✦</span>
+<span style="left:19%;top:74%;font-size:1.52cqw">✦</span>
+</div>
+<div class="copy">
+<h1><span>LES OMBRES</span>D’ARTÉMIS</h1>
+<p class="subtitle">PROTECTION FÉLINE</p>
+<a class="enter" href="../#accueil">ENTRER</a>
+</div>
+<p class="motto" style="opacity:0;text-align:center;margin:0">Chaque ombre mérite sa lumière.</p>
+<noscript>Active JavaScript pour voir l’introduction. <a href="../#accueil">Entrer sur le site</a></noscript>
+</main>
+</body>
+</html>
